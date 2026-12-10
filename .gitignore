@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.pem
+*.key
+banking_data.json
